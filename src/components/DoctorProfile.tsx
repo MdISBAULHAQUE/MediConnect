@@ -28,17 +28,17 @@ export function DoctorProfile() {
   const [isAvailable, setIsAvailable] = useState(true);
 
   const [profile, setProfile] = useState({
-    name: user?.name || "Dr. Sarah Wilson",
-    email: "dr.wilson@medpulse.com",
+    name: user?.name || "Dr. Ashique Ahmed",
+    email: "dr.ashique@medpulse.com",
     phone: "(555) 123-4567",
     specialization: "Cardiology",
     license: "MD123456789",
     experience: "12 years",
-    location: "New York, NY",
+    location: "Kolkata , WB",
     bio: "Board-certified cardiologist with expertise in interventional cardiology and heart disease prevention. Passionate about providing comprehensive cardiac care with a focus on patient education and preventive medicine.",
     education: "MD from Harvard Medical School, Residency at Johns Hopkins",
     certifications: ["Board Certified in Cardiology", "Advanced Cardiac Life Support (ACLS)", "Interventional Cardiology Certification"],
-    languages: ["English", "Spanish", "French"],
+    languages: ["English", "Bengali", "Hindi"],
     consultationFee: "$200",
     workingHours: "Mon-Fri: 9:00 AM - 6:00 PM"
   });

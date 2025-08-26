@@ -5,9 +5,9 @@ import { FileText, Download, Calendar, User } from "lucide-react";
 
 export function PatientRecords() {
   const records = [
-    { id: 1, type: "Blood Test", date: "Dec 15, 2024", doctor: "Dr. Sarah Wilson", result: "Normal", status: "completed" },
-    { id: 2, type: "X-Ray", date: "Dec 10, 2024", doctor: "Dr. Michael Chen", result: "Clear", status: "completed" },
-    { id: 3, type: "Prescription", date: "Dec 5, 2024", doctor: "Dr. Emma Davis", result: "Active", status: "active" },
+    { id: 1, type: "Blood Test", date: "Dec 15, 2024", doctor: "Dr. Ashique Ahmed", result: "Normal", status: "completed" },
+    { id: 2, type: "X-Ray", date: "Dec 10, 2024", doctor: "Dr.Hamid Ali", result: "Clear", status: "completed" },
+    { id: 3, type: "Prescription", date: "Dec 5, 2024", doctor: "Dr. S Mitra", result: "Active", status: "active" },
   ];
 
   return (

@@ -15,21 +15,21 @@ export function PatientOverview() {
   ];
 
   const upcomingAppointments = [
-    { date: "Today", time: "2:00 PM", doctor: "Dr. Sarah Wilson", specialty: "Cardiology", type: "Follow-up" },
-    { date: "Thu, Dec 21", time: "10:30 AM", doctor: "Dr. Michael Chen", specialty: "General Medicine", type: "Check-up" },
-    { date: "Mon, Dec 25", time: "3:00 PM", doctor: "Dr. Emma Davis", specialty: "Dermatology", type: "Consultation" },
+    { date: "Today", time: "2:00 PM", doctor: "Dr. Ashique Ahmed", specialty: "Cardiology", type: "Follow-up" },
+    { date: "Thu, Dec 21", time: "10:30 AM", doctor: "Dr.Hamid Ali", specialty: "General Medicine", type: "Check-up" },
+    { date: "Mon, Dec 25", time: "3:00 PM", doctor: "Dr. S Mitra", specialty: "Dermatology", type: "Consultation" },
   ];
 
   const recentRecords = [
-    { date: "Dec 15, 2024", type: "Blood Test", doctor: "Dr. Sarah Wilson", result: "Normal", status: "completed" },
-    { date: "Dec 10, 2024", type: "Prescription", doctor: "Dr. Michael Chen", result: "Medication Updated", status: "active" },
-    { date: "Dec 5, 2024", type: "X-Ray", doctor: "Dr. Emma Davis", result: "Clear", status: "completed" },
+    { date: "Dec 15, 2024", type: "Blood Test", doctor: "Dr. Ashique Ahmed", result: "Normal", status: "completed" },
+    { date: "Dec 10, 2024", type: "Prescription", doctor: "Dr.Hamid Ali", result: "Medication Updated", status: "active" },
+    { date: "Dec 5, 2024", type: "X-Ray", doctor: "Dr. S Mitra", result: "Clear", status: "completed" },
   ];
 
   const activePrescriptions = [
-    { medication: "Lisinopril 10mg", dosage: "Once daily", doctor: "Dr. Sarah Wilson", expires: "Jan 15, 2025" },
-    { medication: "Metformin 500mg", dosage: "Twice daily", doctor: "Dr. Michael Chen", expires: "Feb 20, 2025" },
-    { medication: "Vitamin D3", dosage: "Once daily", doctor: "Dr. Sarah Wilson", expires: "Mar 1, 2025" },
+    { medication: "Lisinopril 10mg", dosage: "Once daily", doctor: "Dr. Ashique Ahmed", expires: "Jan 15, 2025" },
+    { medication: "Metformin 500mg", dosage: "Twice daily", doctor: "Dr.Hamid Ali", expires: "Feb 20, 2025" },
+    { medication: "Vitamin D3", dosage: "Once daily", doctor: "Dr. Ashique Ahmed", expires: "Mar 1, 2025" },
   ];
 
   return (

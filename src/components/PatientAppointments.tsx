@@ -15,7 +15,7 @@ export function PatientAppointments() {
     upcoming: [
       {
         id: 1,
-        doctor: "Dr. Sarah Wilson",
+        doctor: "Dr. Ashique Ahmed",
         specialty: "Cardiology",
         date: "Today",
         time: "2:00 PM",
@@ -30,7 +30,7 @@ export function PatientAppointments() {
       },
       {
         id: 2,
-        doctor: "Dr. Michael Chen",
+        doctor: "Dr.Hamid Ali",
         specialty: "Neurology",
         date: "Dec 22",
         time: "10:30 AM",
@@ -38,14 +38,14 @@ export function PatientAppointments() {
         status: "confirmed",
         location: "Virtual Consultation",
         duration: "45 min",
-        fee: "$250",
+        fee: "800",
         avatar: "MC",
         notes: "Initial consultation for headaches",
         appointmentType: "video"
       },
       {
         id: 3,
-        doctor: "Dr. Emma Davis",
+        doctor: "Dr. S Mitra",
         specialty: "Dermatology",
         date: "Dec 25",
         time: "3:00 PM",
@@ -53,7 +53,7 @@ export function PatientAppointments() {
         status: "pending",
         location: "Chicago Dermatology Clinic",
         duration: "30 min",
-        fee: "$180",
+        fee: "500",
         avatar: "ED",
         notes: "Annual skin cancer screening",
         appointmentType: "in-person"
@@ -62,7 +62,7 @@ export function PatientAppointments() {
     past: [
       {
         id: 4,
-        doctor: "Dr. James Wilson",
+        doctor: "Dr. Nawaj Karim",
         specialty: "Orthopedics",
         date: "Dec 15",
         time: "1:15 PM",
@@ -70,7 +70,7 @@ export function PatientAppointments() {
         status: "completed",
         location: "Houston Sports Medicine",
         duration: "30 min",
-        fee: "$220",
+        fee: "700",
         avatar: "JW",
         notes: "Post-surgery knee examination",
         appointmentType: "in-person",
@@ -79,7 +79,7 @@ export function PatientAppointments() {
       },
       {
         id: 5,
-        doctor: "Dr. Lisa Anderson",
+        doctor: "Dr.Bholanath Aich",
         specialty: "Pediatrics",
         date: "Dec 10",
         time: "9:00 AM",
@@ -87,7 +87,7 @@ export function PatientAppointments() {
         status: "completed",
         location: "Miami Children's Hospital",
         duration: "45 min",
-        fee: "$150",
+        fee: "800",
         avatar: "LA",
         notes: "Annual wellness visit",
         appointmentType: "in-person",
@@ -96,7 +96,7 @@ export function PatientAppointments() {
       },
       {
         id: 6,
-        doctor: "Dr. Robert Taylor",
+        doctor: "Dr. Farman Ali",
         specialty: "Ophthalmology",
         date: "Dec 5",
         time: "3:45 PM",
@@ -104,7 +104,7 @@ export function PatientAppointments() {
         status: "completed",
         location: "Virtual Consultation",
         duration: "30 min",
-        fee: "$190",
+        fee: "600",
         avatar: "RT",
         notes: "Eye strain and vision concerns",
         appointmentType: "video",
@@ -123,7 +123,7 @@ export function PatientAppointments() {
         status: "cancelled",
         location: "Downtown Medical Center",
         duration: "30 min",
-        fee: "$180",
+        fee: "500",
         avatar: "MG",
         notes: "General health consultation",
         appointmentType: "in-person",
